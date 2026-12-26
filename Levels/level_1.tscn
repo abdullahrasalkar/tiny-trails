@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://bji2ypqjxb4p4" path="res://scenes/platform.tscn" id="6_rs4xw"]
 [ext_resource type="PackedScene" uid="uid://dfmgu4nv16opa" path="res://scenes/slime.tscn" id="7_lk57d"]
 [ext_resource type="PackedScene" uid="uid://b8s03okkbcmya" path="res://flag.tscn" id="8_77x7w"]
+[ext_resource type="PackedScene" uid="uid://bwy5g82gfxp4m" path="res://scenes/checkpoint.tscn" id="9_xoyoh"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_u67dh"]
 distance = 84.0
@@ -200,3 +201,6 @@ position = Vector2(1295, -192)
 
 [node name="Area2D" parent="." unique_id=167865560 instance=ExtResource("8_77x7w")]
 position = Vector2(1193, -224)
+
+[node name="checkpoint" parent="." unique_id=997862632 instance=ExtResource("9_xoyoh")]
+position = Vector2(830, 80)
